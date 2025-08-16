@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>call stack</h1>
+
+    <script>
+
+        function first() {
+            console.log("I am the first function")
+            second()
+        }
+
+        function second() {
+            console.log("I am the second function")
+            first()
+        }
+            
+        function third() {
+            console.log("I am the third function")
+        }
+        third()
+
+
+    </script>
+</body>
+</html>
